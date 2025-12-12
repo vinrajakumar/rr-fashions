@@ -8,7 +8,7 @@ export default function Home() {
             <section className="relative h-[80vh] w-full overflow-hidden">
                 <div className="absolute inset-0 bg-stone-900/30 z-10"></div>
                 <img
-                    src="/src/assets/images/ethnic_wear_hero_banner.png"
+                    src="/images/hero-banner.png"
                     alt="Elegant Ethnic Wear"
                     className="absolute inset-0 w-full h-full object-cover leading-none"
                 />

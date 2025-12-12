@@ -11,7 +11,7 @@ export default function Navbar() {
                 <div className="flex justify-between items-center h-20">
                     {/* Logo */}
                     <Link to="/" className="flex-shrink-0 flex items-center gap-3">
-                        <img src="/src/assets/images/logo.jpg" alt="RR Fashions" className="h-12 w-12 rounded-full object-cover border border-accent/30" />
+                        <img src="/images/logo.jpg" alt="RR Fashions" className="h-12 w-12 rounded-full object-cover border border-accent/30" />
                         <div>
                             <h1 className="font-serif text-2xl font-bold text-primary tracking-wide">RR Fashions</h1>
                             <p className="text-[0.65rem] uppercase tracking-[0.2em] text-accent font-medium">Ethnic Elegance</p>
